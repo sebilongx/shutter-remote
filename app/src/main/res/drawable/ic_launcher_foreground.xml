@@ -1,0 +1,20 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer shutter ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,26 A28,28 0 1,0 54,82 A28,28 0 1,0 54,26 Z"
+        android:strokeWidth="4.5"
+        android:strokeColor="#F4F6FA" />
+    <!-- Inner crimson shutter button -->
+    <path
+        android:fillColor="#FF3B5C"
+        android:pathData="M54,34 A20,20 0 1,0 54,74 A20,20 0 1,0 54,34 Z" />
+    <!-- Specular highlight dot -->
+    <path
+        android:fillColor="#55FFFFFF"
+        android:pathData="M47,43 A5,5 0 1,0 47,53 A5,5 0 1,0 47,43 Z" />
+</vector>
